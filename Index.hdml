@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr. Akash Patil</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  color: #222;
+}
+header {
+  background: #102a43;
+  color: white;
+  text-align: center;
+  padding: 35px 10px;
+}
+nav {
+  background: #1769aa;
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+h2 {
+  color: #1769aa;
+  text-align: center;
+}
+.container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.subjects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 10px #ccc;
+}
+.card h3 {
+  color: #1769aa;
+}
+footer {
+  background: #102a43;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Mr. Akash Patil</h1>
+<p>Your Learning, Our Mission</p>
+<p>Physics | Chemistry | Mathematics</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#subjects">Subjects</a>
+<a href="#notes">Notes</a>
+<a href="#about">About</a>
+</nav>
+
+<div class="container" id="home">
+<h2>Welcome to Our Study Website</h2>
+<p style="text-align:center">
+Learn Better. Practice More. Achieve Your Goals!
+</p>
+
+<h2 id="subjects">Our Subjects</h2>
+<div class="subjects">
+
+<div class="card">
+<h3>⚡ Physics</h3>
+<p>Notes, Formulas, Diagrams and Numericals</p>
+</div>
+
+<div class="card">
+<h3>🧪 Chemistry</h3>
+<p>Organic, Inorganic and Physical Chemistry</p>
+</div>
+
+<div class="card">
+<h3>📐 Mathematics</h3>
+<p>Formulas, Examples and Solutions</p>
+</div>
+
+</div>
+
+<h2 id="notes">Study Materials</h2>
+<div class="card">
+<h3>Complete Study Resources</h3>
+<p>Chapter-wise Notes</p>
+<p>Important Questions and Answers</p>
+<p>PDF Notes and Diagrams</p>
+<p>CET and JEE Preparation</p>
+<p>Basic to Advanced Learning</p>
+</div>
+
+<h2 id="about">About Us</h2>
+<p style="text-align:center">
+A learning platform for students preparing for CET, JEE and other examinations.
+</p>
+</div>
+
+<footer>
+<p>© 2026 Mr. Akash Patil</p>
+<p>Education for Everyone</p>
+</footer>
+
+</body>
+</html>
